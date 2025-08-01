@@ -1,0 +1,13 @@
+pypdf
+langchain
+langchain-openai
+openai
+chromadb
+tqdm
+pandas
+numpy
+python-dotenv
+streamlit
+tiktoken
+tabula-py
+openpyxl
